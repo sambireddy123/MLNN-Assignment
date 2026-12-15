@@ -1,0 +1,13 @@
+# Libraries used by both notebooks (Claude/ and Chatgpt/).
+# Minimum versions, so the file installs on Google Colab and on a local Python 3.10+.
+# The reported results were produced with Python 3.13, scikit-learn 1.9.1 and xgboost 3.4.1.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.6
+xgboost>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1
+ipython>=8.0
+jupyter
